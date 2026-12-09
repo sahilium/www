@@ -1,17 +1,15 @@
-# Build context for Dockerfile.frontend (Astro static site build).
-
-# dependencies and build output — regenerated inside the image
+# dependencies and build output
 node_modules/
 dist/
 .astro/
 test-results/
 playwright-report/
 
-# version control — not needed for the build
+# version control
 .git/
 **/.git
 
-# local environment and secrets — never copy into images
+# local environment and secrets
 .env
 .env.*
 *.pem
@@ -25,6 +23,11 @@ obsidian-plugin/
 # editor / tooling state
 .vscode/
 .crush/
+
+# orchestration/docs
+compose.yaml
+deploy/README.md
+README.md
 
 # CI and coverage artifacts
 .github/

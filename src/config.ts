@@ -29,8 +29,8 @@ export const siteConfig: SiteConfig = {
   postsPerPage: 10,
   analytics: {
     umami: {
-      websiteId: "",
-      src: "",
+      websiteId: "83ca8dfa-a525-4967-9fff-612254dc8f60",
+      src: "https://analytics.sahil.im/script.js",
     },
   },
   rss: {
